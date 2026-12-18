@@ -1,1 +1,1 @@
-<img src="./hb.svg" alt="Alt text" width="600" />
+<img src="./hb.svg" alt="Alt text" width="800" />
