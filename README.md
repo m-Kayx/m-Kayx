@@ -1,1 +1,1 @@
-![Banner](./hb.svg)
+![Banner](./assets/hb.svg)
