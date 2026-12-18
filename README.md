@@ -1,1 +1,3 @@
-<img src="./hb.svg" alt="Alt text" width="800" />
+<p align="center">
+  <img src="./hb.svg" width="100%" alt="Banner" />
+</p>
